@@ -1,0 +1,2467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ===== Primary SEO ===== -->
+  <title>99 Profit Calculator Pakistan – Free Price Tool (PKR)</title>
+  <meta name="description" content="Free profit calculator for Pakistani online sellers: enter cost, delivery and slab profit, get a price ending in 99 and your real profit. No signup, no ads." />
+  <meta name="keywords" content="99 profit calculator, price calculator Pakistan, selling price calculator PKR, reseller price calculator, COD price calculator, dropshipping pricing Pakistan, price ending 99, ecommerce profit calculator" />
+  <meta name="author" content="Azsolutionspro" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="theme-color" content="#ff6a00" />
+  <meta name="color-scheme" content="light" />
+
+  <!-- IMPORTANT: replace https://99profitcalculator.dev with your real Cloudflare Pages URL everywhere in this file -->
+  <link rel="canonical" href="https://99profitcalculator.dev/" />
+  <link rel="alternate" hreflang="en-pk" href="https://99profitcalculator.dev/" />
+  <link rel="alternate" hreflang="x-default" href="https://99profitcalculator.dev/" />
+
+  <!-- ===== Open Graph / Twitter ===== -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="99 Profit Calculator" />
+  <meta property="og:title" content="99 Profit Calculator – Price Ending in 99 + Real Profit (PKR)" />
+  <meta property="og:description" content="Enter product price. Delivery and slab profit are added automatically, and you get a clean price ending in 99 with your actual side profit. Free, no signup." />
+  <meta property="og:url" content="https://99profitcalculator.dev/" />
+  <meta property="og:image" content="https://99profitcalculator.dev/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="99 Profit Calculator – final selling price ending in 99 and side profit in PKR" />
+  <meta property="og:locale" content="en_PK" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="99 Profit Calculator – Price Ending in 99 + Real Profit (PKR)" />
+  <meta name="twitter:description" content="Free price calculator for Pakistani online sellers and resellers. Delivery + slab profit + 99 ending, done in one step." />
+  <meta name="twitter:image" content="https://99profitcalculator.dev/og-image.png" />
+
+  <!-- ===== Fonts (only 2 families = faster page) ===== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Montserrat:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- ===== Icons ===== -->
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+
+  <!-- ===== Structured data (JSON-LD) ===== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://99profitcalculator.dev/#website",
+        "url": "https://99profitcalculator.dev/",
+        "name": "99 Profit Calculator",
+        "inLanguage": "en-PK",
+        "publisher": { "@id": "https://99profitcalculator.dev/#author" }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://99profitcalculator.dev/#author",
+        "name": "Azsolutionspro",
+        "url": "https://azsolutionspro.pages.dev/"
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://99profitcalculator.dev/#app",
+        "name": "99 Profit Calculator",
+        "url": "https://99profitcalculator.dev/",
+        "description": "Free pricing calculator for Pakistani online sellers and resellers. Adds delivery and a slab-based profit to your product price and rounds the result to a price ending in 99, then shows your actual profit.",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Any (runs in the browser)",
+        "browserRequirements": "Requires JavaScript",
+        "inLanguage": ["en", "ur-Latn"],
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "PKR" },
+        "datePublished": "2026-11-27",
+        "dateModified": "2026-11-27",
+        "author": { "@id": "https://99profitcalculator.dev/#author" },
+        "isPartOf": { "@id": "https://99profitcalculator.dev/#website" },
+        "featureList": [
+          "Automatic slab-based profit",
+          "Custom delivery charges up to PKR 500",
+          "Selling price rounded to end in 99",
+          "Real side profit after rounding",
+          "Copy summary and download as PNG",
+          "Settings are stored only on your own device"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is this calculator really free?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. There is no signup, no payment and no ads. The code is open source, so you can also host your own copy." }
+          },
+          {
+            "@type": "Question",
+            "name": "Why should a price end in 99?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Prices like 2,899 look noticeably cheaper to a buyer than 2,900 even though the gap is one rupee. Many online stores use this so the price feels like a deal, and the extra rupees you gain from rounding up are also a small bonus for you." }
+          },
+          {
+            "@type": "Question",
+            "name": "How is the final price calculated?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Product price + delivery charges + the profit of the slab your product falls in. That total is then rounded up to the nearest number ending in 99. The extra rupees from rounding are added to your profit." }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I change delivery charges and my profit slabs?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Open Settings, switch to Custom, and set delivery up to PKR 500 and your own price ranges with the profit you want on each. Changes are saved automatically in your browser." }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it include Daraz commission or payment gateway fees?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. The calculator works on cost, delivery and your target profit. If you sell on a marketplace or use a payment gateway, add the expected fee to your slab profit so it is covered." }
+          },
+          {
+            "@type": "Question",
+            "name": "Is my data stored anywhere?",
+            "acceptedAnswer": { "@type": "Answer", "text": "The calculations run in your browser. Your custom settings are saved only in your own browser storage and are not sent to any server." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg-white: #ffffff;
+      --ink-black: #000000;
+      --accent-orange: #ff6a00;
+      --accent-dark-orange: #c84b00;
+      --font-display: 'Montserrat', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      --font-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-white);
+      color: var(--ink-black);
+      font-family: var(--font-body);
+      line-height: 1.5;
+      min-height: 100vh;
+      padding: 28px 16px 56px;
+    }
+
+    body.modal-open {
+      overflow: hidden;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 8px;
+      background: var(--ink-black);
+      color: var(--bg-white);
+      padding: 8px 14px;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 13px;
+      z-index: 3000;
+    }
+
+    .skip-link:focus {
+      left: 8px;
+    }
+
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+    }
+
+    /* Header */
+    .top-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 20px;
+      border-bottom: 2px solid var(--ink-black);
+      margin-bottom: 28px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-badge {
+      background-color: var(--accent-orange);
+      color: var(--bg-white);
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 15px;
+      padding: 8px 12px;
+      border: 2px solid var(--ink-black);
+      letter-spacing: 0.5px;
+    }
+
+    .brand-title {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 22px;
+      color: var(--ink-black);
+    }
+
+    .top-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .developed-by {
+      font-family: var(--font-body);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .developed-by a {
+      color: var(--ink-black);
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    .developed-by a:hover {
+      color: var(--accent-orange);
+    }
+
+    .settings-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--bg-white);
+      color: var(--ink-black);
+      border: 2px solid var(--ink-black);
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 8px 14px;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .settings-btn svg {
+      width: 16px;
+      height: 16px;
+      transition: transform 0.4s ease;
+    }
+
+    .settings-btn:hover,
+    .settings-btn:focus-visible {
+      background-color: var(--accent-orange);
+      color: var(--bg-white);
+    }
+
+    .settings-btn:hover svg {
+      transform: rotate(90deg);
+    }
+
+    .mode-tag {
+      background-color: var(--ink-black);
+      color: var(--bg-white);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      padding: 2px 6px;
+    }
+
+    /* Hero */
+    .hero {
+      margin-bottom: 28px;
+    }
+
+    .hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(26px, 4vw, 38px);
+      font-weight: 800;
+      color: var(--ink-black);
+      margin-bottom: 8px;
+    }
+
+    .hero h1 span {
+      color: var(--accent-dark-orange);
+    }
+
+    .hero p {
+      font-family: var(--font-body);
+      font-size: 16px;
+      color: var(--ink-black);
+      max-width: 740px;
+    }
+
+    /* Main Grid */
+    .calc-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 24px;
+      margin-bottom: 36px;
+    }
+
+    @media (max-width: 820px) {
+      .calc-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .panel {
+      background-color: var(--bg-white);
+      border: 2px solid var(--ink-black);
+      padding: 24px;
+    }
+
+    .panel-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 18px;
+      padding-bottom: 12px;
+      border-bottom: 1.5px solid var(--ink-black);
+    }
+
+    .panel-header h2 {
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--ink-black);
+    }
+
+    .tier-pill {
+      background-color: var(--accent-orange);
+      color: var(--bg-white);
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border: 1.5px solid var(--ink-black);
+    }
+
+    .field-label {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink-black);
+      margin-bottom: 8px;
+    }
+
+    .input-wrap {
+      display: flex;
+      align-items: stretch;
+      border: 2px solid var(--ink-black);
+      background-color: var(--bg-white);
+      margin-bottom: 14px;
+    }
+
+    .currency-tag {
+      background-color: var(--ink-black);
+      color: var(--bg-white);
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 15px;
+      padding: 0 14px;
+      display: flex;
+      align-items: center;
+    }
+
+    input[type="number"] {
+      width: 100%;
+      border: none;
+      background-color: var(--bg-white);
+      color: var(--ink-black);
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 700;
+      padding: 12px 14px;
+    }
+
+    input[type="number"]:focus {
+      outline: 3px solid var(--accent-orange);
+      outline-offset: -2px;
+    }
+
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--accent-orange);
+      cursor: pointer;
+      margin-bottom: 16px;
+    }
+
+    .quick-presets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .preset-btn {
+      background-color: var(--bg-white);
+      color: var(--ink-black);
+      border: 1.5px solid var(--ink-black);
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 10px;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .preset-btn:hover,
+    .preset-btn.active {
+      background-color: var(--accent-orange);
+      color: var(--bg-white);
+      border-color: var(--ink-black);
+    }
+
+    .summary-lines {
+      border-top: 1.5px dashed var(--ink-black);
+      padding-top: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .line-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: var(--font-body);
+      font-size: 14px;
+    }
+
+    .line-row strong {
+      font-family: var(--font-display);
+      font-weight: 700;
+    }
+
+    .status-note {
+      margin-top: 14px;
+      padding: 10px 12px;
+      border-left: 4px solid var(--accent-dark-orange);
+      background-color: var(--bg-white);
+      border-top: 1px solid var(--ink-black);
+      border-right: 1px solid var(--ink-black);
+      border-bottom: 1px solid var(--ink-black);
+      font-size: 13px;
+      font-family: var(--font-body);
+      color: var(--ink-black);
+    }
+
+    /* Result Cards */
+    .highlight-box {
+      background-color: var(--accent-orange);
+      color: var(--bg-white);
+      border: 2px solid var(--ink-black);
+      padding: 18px;
+      margin-bottom: 16px;
+    }
+
+    .highlight-label {
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      margin-bottom: 4px;
+    }
+
+    .highlight-price {
+      font-family: var(--font-display);
+      font-size: 36px;
+      font-weight: 800;
+      line-height: 1.15;
+    }
+
+    .highlight-sub {
+      font-family: var(--font-body);
+      font-size: 13px;
+      margin-top: 6px;
+    }
+
+    .profit-side-box {
+      background-color: var(--bg-white);
+      color: var(--ink-black);
+      border: 2px solid var(--ink-black);
+      border-left: 6px solid var(--accent-dark-orange);
+      padding: 16px;
+      margin-bottom: 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .profit-side-box .label {
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--accent-dark-orange);
+    }
+
+    .profit-side-box .desc {
+      font-family: var(--font-body);
+      font-size: 12px;
+      color: var(--ink-black);
+    }
+
+    .profit-side-box .amount {
+      font-family: var(--font-display);
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--ink-black);
+      white-space: nowrap;
+    }
+
+    .breakdown-box {
+      border: 1.5px solid var(--ink-black);
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .copy-btn {
+      width: 100%;
+      background-color: var(--ink-black);
+      color: var(--bg-white);
+      border: 2px solid var(--ink-black);
+      font-family: var(--font-display);
+      font-size: 14px;
+      font-weight: 700;
+      padding: 12px 16px;
+      cursor: pointer;
+      transition: background-color 0.15s ease;
+    }
+
+    .copy-btn:hover {
+      background-color: var(--accent-dark-orange);
+      border-color: var(--ink-black);
+    }
+
+    /* Slabs Reference Table */
+    .slabs-section {
+      background-color: var(--bg-white);
+      border: 2px solid var(--ink-black);
+      padding: 24px;
+    }
+
+    .slabs-section h2 {
+      font-family: var(--font-display);
+      font-size: 20px;
+      font-weight: 800;
+      margin-bottom: 14px;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: var(--font-body);
+      font-size: 14px;
+    }
+
+    th, td {
+      border: 1.5px solid var(--ink-black);
+      padding: 11px 14px;
+      text-align: left;
+    }
+
+    th {
+      background-color: var(--ink-black);
+      color: var(--bg-white);
+      font-family: var(--font-display);
+      font-weight: 600;
+    }
+
+    tr.active-slab {
+      background-color: var(--accent-orange);
+      color: var(--bg-white);
+      font-weight: 700;
+    }
+
+    /* ===== SEO content sections ===== */
+    .guide {
+      margin-top: 36px;
+    }
+
+    .guide-block {
+      border: 2px solid var(--ink-black);
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+
+    .guide-block h2 {
+      font-family: var(--font-display);
+      font-size: 20px;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    .guide-block h3 {
+      font-family: var(--font-display);
+      font-size: 15px;
+      font-weight: 700;
+      margin: 16px 0 6px;
+    }
+
+    .guide-block p {
+      font-size: 15px;
+      margin-bottom: 12px;
+      max-width: 780px;
+    }
+
+    .guide-block p:last-child {
+      margin-bottom: 0;
+    }
+
+    .guide-block ul,
+    .guide-block ol {
+      margin: 0 0 12px 22px;
+      font-size: 15px;
+      max-width: 780px;
+    }
+
+    .guide-block li {
+      margin-bottom: 6px;
+    }
+
+    .formula {
+      display: block;
+      border-left: 5px solid var(--accent-orange);
+      border-top: 1.5px solid var(--ink-black);
+      border-right: 1.5px solid var(--ink-black);
+      border-bottom: 1.5px solid var(--ink-black);
+      padding: 12px 14px;
+      margin: 12px 0 14px;
+      font-family: var(--font-display);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .guide-block a {
+      color: var(--accent-dark-orange);
+      font-weight: 700;
+    }
+
+    .guide-block a:hover {
+      color: var(--ink-black);
+    }
+
+    details.faq-item {
+      border: 1.5px solid var(--ink-black);
+      margin-bottom: 10px;
+    }
+
+    details.faq-item summary {
+      cursor: pointer;
+      padding: 12px 14px;
+      font-family: var(--font-display);
+      font-size: 14px;
+      font-weight: 700;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    details.faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    details.faq-item summary::after {
+      content: '+';
+      font-size: 20px;
+      line-height: 1;
+      color: var(--accent-dark-orange);
+    }
+
+    details.faq-item[open] summary::after {
+      content: '–';
+    }
+
+    details.faq-item[open] summary {
+      background-color: var(--accent-orange);
+      color: var(--bg-white);
+    }
+
+    details.faq-item[open] summary::after {
+      color: var(--bg-white);
+    }
+
+    details.faq-item p {
+      padding: 12px 14px;
+      margin: 0;
+      border-top: 1.5px solid var(--ink-black);
+    }
+
+    .site-footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 2px solid var(--ink-black);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 13px;
+    }
+
+    .site-footer nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .site-footer a {
+      color: var(--ink-black);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .site-footer a:hover {
+      color: var(--accent-orange);
+    }
+
+    .site-footer .disclaimer {
+      width: 100%;
+      font-size: 12px;
+    }
+
+    .noscript-note {
+      border: 2px solid var(--ink-black);
+      border-left: 6px solid var(--accent-dark-orange);
+      padding: 12px 14px;
+      margin-bottom: 20px;
+      font-size: 14px;
+    }
+
+    /* Settings Modal */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background-color: rgba(0, 0, 0, 0.6);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 1000;
+      opacity: 0;
+      transition: opacity 0.2s ease;
+    }
+
+    .modal-overlay.open {
+      display: flex;
+    }
+
+    .modal-overlay.visible {
+      opacity: 1;
+    }
+
+    .modal {
+      background-color: var(--bg-white);
+      border: 2px solid var(--ink-black);
+      box-shadow: 6px 6px 0 var(--accent-orange);
+      width: 100%;
+      max-width: 760px;
+      max-height: 92vh;
+      display: flex;
+      flex-direction: column;
+      transform: translateY(18px) scale(0.98);
+      transition: transform 0.25s ease;
+    }
+
+    .modal-overlay.visible .modal {
+      transform: none;
+    }
+
+    .modal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 24px;
+      border-bottom: 2px solid var(--ink-black);
+    }
+
+    .modal-header h2 {
+      font-family: var(--font-display);
+      font-size: 20px;
+      font-weight: 800;
+    }
+
+    .modal-close {
+      width: 36px;
+      height: 36px;
+      background-color: var(--bg-white);
+      color: var(--ink-black);
+      border: 2px solid var(--ink-black);
+      font-family: var(--font-display);
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .modal-close:hover {
+      background-color: var(--accent-orange);
+      color: var(--bg-white);
+    }
+
+    .modal button:focus-visible {
+      outline: 3px solid var(--accent-dark-orange);
+      outline-offset: 2px;
+    }
+
+    .modal.loading .modal-content {
+      display: none;
+    }
+
+    .modal:not(.loading) .modal-loader {
+      display: none;
+    }
+
+    .modal-loader {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      padding: 64px 24px;
+      font-family: var(--font-display);
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .spinner {
+      width: 44px;
+      height: 44px;
+      border: 4px solid var(--ink-black);
+      border-top-color: var(--accent-orange);
+      border-radius: 50%;
+      animation: spin 0.7s linear infinite;
+    }
+
+    .load-bar {
+      width: 190px;
+      height: 8px;
+      border: 1.5px solid var(--ink-black);
+    }
+
+    .load-bar span {
+      display: block;
+      height: 100%;
+      width: 0;
+      background-color: var(--accent-orange);
+      animation: fill 0.7s ease forwards;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    @keyframes fill {
+      to { width: 100%; }
+    }
+
+    @keyframes reveal {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: none; }
+    }
+
+    @keyframes shake {
+      0%, 100% { transform: translateX(0); }
+      25% { transform: translateX(-5px); }
+      75% { transform: translateX(5px); }
+    }
+
+    .modal:not(.loading) .modal-content {
+      animation: reveal 0.3s ease both;
+    }
+
+    .modal-body {
+      padding: 20px 24px;
+      overflow-y: auto;
+    }
+
+    .modal-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 24px;
+      border-top: 2px solid var(--ink-black);
+      font-family: var(--font-body);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .done-btn {
+      width: auto;
+      padding: 10px 24px;
+    }
+
+    .mode-switch {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      border: 2px solid var(--ink-black);
+    }
+
+    .mode-btn {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      background-color: var(--bg-white);
+      color: var(--ink-black);
+      border: none;
+      padding: 12px 14px;
+      text-align: left;
+      font-family: var(--font-display);
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .mode-btn + .mode-btn {
+      border-left: 2px solid var(--ink-black);
+    }
+
+    .mode-btn strong {
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .mode-btn span {
+      font-size: 12px;
+      font-weight: 500;
+    }
+
+    .mode-btn:hover,
+    .mode-btn.active {
+      background-color: var(--accent-orange);
+      color: var(--bg-white);
+    }
+
+    .field-group {
+      margin-top: 22px;
+    }
+
+    .field-group h3 {
+      font-family: var(--font-display);
+      font-size: 16px;
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+
+    .field-title-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .field-title-row .field-label {
+      margin-bottom: 0;
+    }
+
+    .hint {
+      font-family: var(--font-body);
+      font-size: 13px;
+      margin-bottom: 10px;
+    }
+
+    .hint.warn {
+      color: var(--accent-dark-orange);
+      font-weight: 700;
+    }
+
+    .input-wrap.compact {
+      margin-bottom: 0;
+    }
+
+    .input-wrap.compact input[type="number"] {
+      font-size: 17px;
+      padding: 9px 12px;
+      min-width: 0;
+    }
+
+    .input-wrap.shake {
+      animation: shake 0.3s ease 2;
+      border-color: var(--accent-dark-orange);
+    }
+
+    input[type="number"]:disabled {
+      color: var(--ink-black);
+      background-color: var(--bg-white);
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+
+    .delivery-field {
+      max-width: 280px;
+    }
+
+    .caution-wrap {
+      position: relative;
+      display: inline-flex;
+    }
+
+    .caution-btn {
+      width: 22px;
+      height: 22px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0;
+      background-color: var(--accent-orange);
+      color: var(--bg-white);
+      border: 2px solid var(--ink-black);
+      border-radius: 50%;
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 800;
+      line-height: 1;
+      cursor: help;
+    }
+
+    .caution-tip {
+      position: absolute;
+      left: 50%;
+      bottom: calc(100% + 10px);
+      transform: translateX(-50%);
+      width: 240px;
+      background-color: var(--ink-black);
+      color: var(--bg-white);
+      font-family: var(--font-body);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 8px 10px;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.15s ease;
+      z-index: 5;
+    }
+
+    .caution-wrap:hover .caution-tip,
+    .caution-btn:focus-visible + .caution-tip,
+    .caution-wrap.show .caution-tip {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .slab-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr auto;
+      gap: 10px;
+      align-items: end;
+      border: 1.5px solid var(--ink-black);
+      padding: 12px;
+      margin-bottom: 10px;
+    }
+
+    .slab-row.invalid {
+      border-left: 5px solid var(--accent-dark-orange);
+    }
+
+    .cell {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      min-width: 0;
+    }
+
+    .cell-label {
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .row-del {
+      width: 42px;
+      height: 42px;
+      background-color: var(--bg-white);
+      color: var(--ink-black);
+      border: 2px solid var(--ink-black);
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .row-del:hover:not(:disabled) {
+      background-color: var(--accent-orange);
+      color: var(--bg-white);
+    }
+
+    .row-del:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+
+    .row-msg {
+      grid-column: 1 / -1;
+      font-family: var(--font-body);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent-dark-orange);
+    }
+
+    .add-row-btn {
+      width: 100%;
+      background-color: var(--bg-white);
+      color: var(--ink-black);
+      border: 2px dashed var(--ink-black);
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 11px 14px;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .add-row-btn:hover {
+      background-color: var(--accent-orange);
+      color: var(--bg-white);
+    }
+
+    @media (max-width: 560px) {
+      .slab-row {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .slab-row .cell:nth-child(3),
+      .slab-row .row-del {
+        grid-column: 1 / -1;
+      }
+
+      .slab-row .row-del {
+        width: 100%;
+      }
+
+      .modal-body,
+      .modal-header,
+      .modal-footer {
+        padding-left: 16px;
+        padding-right: 16px;
+      }
+    }
+
+    /* Copy Popup */
+    .copy-modal {
+      max-width: 460px;
+    }
+
+    .copy-preview {
+      border: 1.5px solid var(--ink-black);
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin: 10px 0 16px;
+      font-family: var(--font-body);
+      font-size: 14px;
+    }
+
+    .copy-line strong {
+      font-weight: 700;
+    }
+
+    .copy-line span {
+      font-weight: 400;
+    }
+
+    .check-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .check-row input {
+      width: 18px;
+      height: 18px;
+      margin-top: 1px;
+      flex-shrink: 0;
+      accent-color: var(--accent-orange);
+      cursor: pointer;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      top: 20px;
+      right: 16px;
+      z-index: 2000;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      max-width: calc(100vw - 32px);
+      background-color: var(--bg-white);
+      color: var(--ink-black);
+      border: 2px solid var(--ink-black);
+      border-left: 6px solid var(--accent-orange);
+      box-shadow: 4px 4px 0 var(--accent-orange);
+      padding: 12px 18px;
+      font-family: var(--font-display);
+      font-size: 14px;
+      font-weight: 600;
+      transform: translateX(calc(100% + 32px));
+      visibility: hidden;
+      transition: transform 0.35s ease, visibility 0.35s;
+    }
+
+    .toast.show {
+      transform: translateX(0);
+      visibility: visible;
+    }
+
+    .toast-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      width: 24px;
+      height: 24px;
+      background-color: var(--accent-orange);
+      color: var(--bg-white);
+      border: 2px solid var(--ink-black);
+      border-radius: 50%;
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#calculator">Skip to calculator</a>
+
+  <div class="container">
+    <header class="top-bar">
+      <div class="brand">
+        <div class="brand-badge">99 RULE</div>
+        <div class="brand-title">Profit Calculator</div>
+      </div>
+
+      <div class="top-actions">
+        <div class="developed-by">
+          Developed by <a href="https://azsolutionspro.pages.dev/" target="_blank" rel="noopener">Azsolutionspro</a>
+        </div>
+
+        <button type="button" class="settings-btn" id="openSettings" aria-haspopup="dialog">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+          </svg>
+          Settings
+          <span class="mode-tag" id="modeTag" hidden>Custom</span>
+        </button>
+      </div>
+    </header>
+
+    <noscript>
+      <p class="noscript-note">
+        Ye calculator JavaScript par chalta hai. Browser mein JavaScript on karein, phir page refresh karein.
+        Neeche di gayi guide aur FAQ phir bhi parh sakte hain.
+      </p>
+    </noscript>
+
+    <section class="hero" id="calculator">
+      <h1>Smart E-Commerce <span>99 Profit</span> Calculator</h1>
+      <p>
+        Product ki base price enter karein — Rs. <span id="heroDelivery">100</span> delivery aur slab ke mutabiq profit khud add ho kar
+        <strong>99</strong> ending price aur side profit nikal aayega. Pakistan ke online sellers, resellers aur COD dropshippers ke liye,
+        bilkul free, na signup na ads.
+      </p>
+    </section>
+
+    <main class="calc-grid">
+      <!-- Left: Inputs -->
+      <div class="panel">
+        <div class="panel-header">
+          <h2>Product Input</h2>
+          <span class="tier-pill" id="slabBadge">Slab: Rs. 1,000 – 5,000</span>
+        </div>
+
+        <label class="field-label" for="productPrice">Product Base Price (PKR)</label>
+        <div class="input-wrap">
+          <span class="currency-tag">PKR</span>
+          <input
+            type="number"
+            id="productPrice"
+            min="0"
+            step="1"
+            value="1740"
+            placeholder="Enter product price"
+          />
+        </div>
+
+        <input
+          type="range"
+          id="priceSlider"
+          min="500"
+          max="100000"
+          step="10"
+          value="1740"
+          aria-label="Product price slider"
+        />
+
+        <div class="quick-presets" id="presetBox"></div>
+
+        <div class="summary-lines">
+          <div class="line-row">
+            <span>Product Base Price</span>
+            <strong id="inBasePrice">PKR 1,740</strong>
+          </div>
+          <div class="line-row">
+            <span>Auto Delivery Charges</span>
+            <strong id="inDelivery">+ PKR 100</strong>
+          </div>
+          <div class="line-row">
+            <span>Auto Tier Profit</span>
+            <strong id="inTierProfit">+ PKR 1,000</strong>
+          </div>
+        </div>
+
+        <div class="status-note" id="rangeStatus">
+          Active Slab: Product Rs. 1,000 se Rs. 5,000 ke darmiyan hai, is liye auto profit PKR 1,000 set hai.
+        </div>
+      </div>
+
+      <!-- Right: Results -->
+      <div class="panel">
+        <div class="panel-header">
+          <h2>Pricing Output</h2>
+          <span class="tier-pill" id="endingTag">Ends in 99</span>
+        </div>
+
+        <div class="highlight-box">
+          <div class="highlight-label">Final Selling Price (End 99)</div>
+          <div class="highlight-price" id="final99Price">PKR 2,899</div>
+          <div class="highlight-sub" id="rawTotalText">
+            Exact Sum (Base + Rs. 100 Delivery + Auto Profit): PKR 2,840
+          </div>
+        </div>
+
+        <div class="profit-side-box">
+          <div>
+            <div class="label">Aapka Side Profit</div>
+            <div class="desc" id="profitRuleDesc">99 rounding ke baad actual net profit</div>
+          </div>
+          <div class="amount" id="sideProfitAmount">PKR 1,059</div>
+        </div>
+
+        <div class="breakdown-box">
+          <div class="line-row">
+            <span>Product + Delivery (Rs. <span id="costDeliveryLabel">100</span>)</span>
+            <strong id="costWithDelivery">PKR 1,840</strong>
+          </div>
+          <div class="line-row">
+            <span>Slab Target Profit</span>
+            <strong id="slabTargetProfit">PKR 1,000</strong>
+          </div>
+          <div class="line-row">
+            <span>99 Rounding Adjustment</span>
+            <strong id="roundingDiff">+ PKR 59</strong>
+          </div>
+        </div>
+
+        <button type="button" class="copy-btn" id="copySummaryBtn">
+          Copy Price &amp; Profit Summary
+        </button>
+      </div>
+    </main>
+
+    <section class="slabs-section" id="slabs" aria-labelledby="slabsHeading">
+      <h2 id="slabsHeading">Profit Slabs Reference (Delivery Rs. <span id="slabsDelivery">100</span> + End 99)</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Product Price Range</th>
+              <th>Auto Profit</th>
+              <th>Delivery</th>
+              <th>Rule</th>
+            </tr>
+          </thead>
+          <tbody id="slabsBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ===== Guide content (visible text for users and search engines) ===== -->
+    <article class="guide" id="guide">
+
+      <section class="guide-block" id="why-99" aria-labelledby="why99Heading">
+        <h2 id="why99Heading">Price 99 par kyun khatam karni chahiye?</h2>
+        <p>
+          Rs. 2,899 aur Rs. 2,900 mein farq sirf ek rupay ka hai, lekin buyer ki nazar pehla digit par jaati hai. 2,899 "do hazaar wali" price lagti hai
+          aur 2,900 "teen hazaar ke qareeb". Isi liye bohat se online stores aur Facebook/Instagram pages apni price 99 par rakhte hain.
+        </p>
+        <p>
+          Mushkil ye hoti hai ke seller har product par haath se hisaab lagata hai, kabhi delivery bhool jata hai, kabhi rounding mein apna profit kam kar leta hai.
+          Ye calculator wohi kaam ek second mein karta hai aur saath mein bata deta hai ke 99 tak round karne ke baad aapke haath mein asal mein kitna bacha.
+        </p>
+      </section>
+
+      <section class="guide-block" id="how-it-works" aria-labelledby="howHeading">
+        <h2 id="howHeading">Final price kaise banti hai?</h2>
+        <p>Hisaab teen qadam ka hai:</p>
+        <ol>
+          <li>Product ki base price mein delivery charges jod diye jaate hain (default Rs. 100).</li>
+          <li>Product jis price slab mein aata hai, uska fixed profit add hota hai.</li>
+          <li>Total ko agle 99 tak round up kar diya jaata hai. Rounding ke jo extra rupay bachte hain, wo bhi aapke profit mein ginay jaate hain.</li>
+        </ol>
+        <span class="formula">Final Price = (Base Price + Delivery + Slab Profit) → agla 99</span>
+
+        <h3>Teen misalein (default settings, delivery Rs. 100)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Base Price</th>
+                <th>Slab Profit</th>
+                <th>Exact Total</th>
+                <th>Final (99)</th>
+                <th>Aapka Profit</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>PKR 700</td><td>PKR 250</td><td>PKR 1,050</td><td>PKR 1,099</td><td>PKR 299</td></tr>
+              <tr><td>PKR 1,740</td><td>PKR 1,000</td><td>PKR 2,840</td><td>PKR 2,899</td><td>PKR 1,059</td></tr>
+              <tr><td>PKR 6,500</td><td>PKR 2,000</td><td>PKR 8,600</td><td>PKR 8,699</td><td>PKR 2,099</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top:12px;">
+          Dekhein, 1,740 wali product par slab profit 1,000 tha lekin 99 tak round hone ke baad asal profit 1,059 ho gaya. Yehi farq calculator "Side Profit" mein dikhata hai.
+        </p>
+      </section>
+
+      <section class="guide-block" id="slab-profit" aria-labelledby="slabHeading2">
+        <h2 id="slabHeading2">Percentage ki jagah slab wala profit kyun?</h2>
+        <p>
+          Sasti cheez par 30% lagayein to profit chand sau rupay rehta hai, aur mehngi cheez par 30% lagayein to customer price dekh kar hi bhaag jata hai.
+          Slab system mein aap khud tay karte hain ke 500 se 999 tak ki cheez par kitna rupya kamana hai, 1,000 se 5,000 tak par kitna, aur is se upar kitna.
+        </p>
+        <p>
+          Default slabs shuru karne ke liye theek hain, lekin har seller ka margin alag hota hai. Settings mein <strong>Custom</strong> chun kar apni ranges, apna profit
+          aur delivery charges (zyada se zyada Rs. 500) set kar lein. Sab kuch aapke browser mein khud save ho jata hai.
+        </p>
+      </section>
+
+      <section class="guide-block" id="margin-vs-markup" aria-labelledby="marginHeading">
+        <h2 id="marginHeading">Margin aur markup ka farq (aksar log ghalat samajhte hain)</h2>
+        <p>
+          Upar wali 1,740 ki misal lein. Delivery ke baad aapki cost 1,840 hai aur bechne ki price 2,899. Profit 1,059 hua.
+        </p>
+        <ul>
+          <li><strong>Markup</strong> = profit ÷ cost = 1,059 ÷ 1,840 ≈ 57.6%</li>
+          <li><strong>Margin</strong> = profit ÷ selling price = 1,059 ÷ 2,899 ≈ 36.5%</li>
+        </ul>
+        <p>
+          Dono sahi hain, bas base alag hai. Jab koi kahe "mera 50% profit hai" to pooch lein ke cost par ya selling price par. Ads aur discounts ka hisaab hamesha margin se lagayein, kyunke
+          wo selling price mein se hi kat'te hain.
+        </p>
+      </section>
+
+      <section class="guide-block" id="cod-tips" aria-labelledby="codHeading">
+        <h2 id="codHeading">COD seller ke liye chhote magar kaam ke nukte</h2>
+        <ul>
+          <li><strong>Delivery ko price mein shamil karein.</strong> Agar aap "free delivery" likhte hain to us ka kharcha is calculator ki delivery field mein daal dein, warna wo aapke profit se jayega.</li>
+          <li><strong>Refused parcel ka nuqsan alag se sochein.</strong> Wapis aane wale parcel par aap delivery dono taraf ki bharte hain. Isi liye slab profit itna rakhein ke ek-do return bhi bardasht ho saken.</li>
+          <li><strong>Marketplace fee profit mein jod lein.</strong> Daraz jaise platform ka commission, ya payment gateway ki fee is calculator mein alag nahi hoti. Apne category ki current fee Seller Center se dekh kar slab profit mein add kar dein.</li>
+          <li><strong>Competitor ki price se pehle apni floor price dekhein.</strong> Calculator ka "Product + Delivery" wala number aapki break-even hai. Is se neeche kabhi na jayein.</li>
+        </ul>
+      </section>
+
+      <section class="guide-block" id="features" aria-labelledby="featuresHeading">
+        <h2 id="featuresHeading">Is calculator mein kya kya hai</h2>
+        <ul>
+          <li>Product price slider ya number se dalein, result usi waqt badal jata hai.</li>
+          <li>Slab badge aur table mein highlight se pata chal jata hai ke product kis range mein hai.</li>
+          <li>"Copy Price &amp; Profit Summary" se hisaab ek click mein copy karein, ya PNG bana kar customer/partner ko bhej dein.</li>
+          <li>Custom delivery aur custom slabs, jo aapke browser mein save rehte hain.</li>
+          <li>Mobile par bhi theek chalta hai, aur koi login ya app install nahi karni.</li>
+        </ul>
+      </section>
+
+      <section class="guide-block" id="faq" aria-labelledby="faqHeading">
+        <h2 id="faqHeading">FAQ</h2>
+
+        <details class="faq-item">
+          <summary>Is this calculator really free?</summary>
+          <p>Yes. There is no signup, no payment and no ads. The code is open source, so you can also host your own copy.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Why should a price end in 99?</summary>
+          <p>Prices like 2,899 look noticeably cheaper to a buyer than 2,900 even though the gap is one rupee. Many online stores use this so the price feels like a deal, and the extra rupees you gain from rounding up are also a small bonus for you.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>How is the final price calculated?</summary>
+          <p>Product price + delivery charges + the profit of the slab your product falls in. That total is then rounded up to the nearest number ending in 99. The extra rupees from rounding are added to your profit.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Can I change delivery charges and my profit slabs?</summary>
+          <p>Yes. Open Settings, switch to Custom, and set delivery up to PKR 500 and your own price ranges with the profit you want on each. Changes are saved automatically in your browser.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Does it include Daraz commission or payment gateway fees?</summary>
+          <p>No. The calculator works on cost, delivery and your target profit. If you sell on a marketplace or use a payment gateway, add the expected fee to your slab profit so it is covered.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Is my data stored anywhere?</summary>
+          <p>The calculations run in your browser. Your custom settings are saved only in your own browser storage and are not sent to any server.</p>
+        </details>
+      </section>
+
+    </article>
+
+    <footer class="site-footer">
+      <span>© 2026 99 Profit Calculator · Developed by <a href="https://azsolutionspro.pages.dev/" target="_blank" rel="noopener">Azsolutionspro</a></span>
+      <nav aria-label="Footer">
+        <a href="#calculator">Calculator</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#faq">FAQ</a>
+        <!-- Replace YOUR-USERNAME with your GitHub username -->
+        <a href="https://github.com/azsolutionspro/99-profit-calculator" target="_blank" rel="noopener">GitHub (open source)</a>
+      </nav>
+      <p class="disclaimer">
+        Disclaimer: results are estimates for pricing guidance. Taxes, marketplace commissions and payment fees are not included automatically. Please verify with your own costs.
+      </p>
+    </footer>
+  </div>
+
+  <!-- Settings Modal -->
+  <div class="modal-overlay" id="settingsOverlay">
+    <div class="modal loading" id="settingsModal" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+      <div class="modal-header">
+        <h2 id="settingsTitle">Settings</h2>
+        <button type="button" class="modal-close" id="closeSettings" aria-label="Settings band karein">&#10005;</button>
+      </div>
+
+      <div class="modal-loader" role="status">
+        <div class="spinner"></div>
+        <div class="load-bar"><span></span></div>
+        <span>Settings load ho rahi hain...</span>
+      </div>
+
+      <div class="modal-body modal-content">
+        <div class="mode-switch" role="group" aria-label="Settings mode">
+          <button type="button" class="mode-btn" data-mode="default">
+            <strong>Default</strong>
+            <span>Jaise abhi hai</span>
+          </button>
+          <button type="button" class="mode-btn" data-mode="custom">
+            <strong>Custom</strong>
+            <span>Apna profit set karein</span>
+          </button>
+        </div>
+
+        <p class="status-note" id="modeNote"></p>
+
+        <div class="field-group">
+          <div class="field-title-row">
+            <label class="field-label" for="deliveryInput">Delivery Charges (PKR)</label>
+            <span class="caution-wrap" id="cautionWrap">
+              <button type="button" class="caution-btn" id="cautionBtn" aria-describedby="cautionTip" aria-label="Delivery charges ki limit">!</button>
+              <span class="caution-tip" id="cautionTip" role="tooltip">Aap 500 se zyada delivery charges set nahi kar sakte.</span>
+            </span>
+          </div>
+          <div class="input-wrap compact delivery-field" id="deliveryWrap">
+            <span class="currency-tag">PKR</span>
+            <input type="number" id="deliveryInput" min="0" max="500" step="1" inputmode="numeric" />
+          </div>
+          <p class="hint" id="deliveryHint" style="margin-top: 8px;">Zyada se zyada PKR 500 tak set kar sakte hain.</p>
+        </div>
+
+        <div class="field-group">
+          <h3>Kis price range par kitna profit?</h3>
+          <p class="hint">Jaise: 100 se 1000 tak ke product par PKR 300 profit. Profit ki koi limit nahi hai.</p>
+          <div id="slabList"></div>
+          <button type="button" class="add-row-btn" id="addRowBtn">+ Nayi Range Add Karein</button>
+          <p class="status-note" id="slabsSummary" hidden></p>
+        </div>
+
+        <div class="field-group">
+          <h3>Copy Popup</h3>
+          <label class="check-row" style="margin-top: 8px;">
+            <input type="checkbox" id="showCopyPopupSetting" />
+            <span>"Copy Price &amp; Profit Summary" ke baad popup dikhayein</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="modal-footer modal-content">
+        <span id="saveStatus" aria-live="polite">Changes khud-ba-khud save hoti hain</span>
+        <button type="button" class="copy-btn done-btn" id="doneSettings">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Copy Popup -->
+  <div class="modal-overlay" id="copyOverlay">
+    <div class="modal copy-modal" id="copyModal" role="dialog" aria-modal="true" aria-labelledby="copyTitle">
+      <div class="modal-header">
+        <h2 id="copyTitle">Copied ✓</h2>
+        <button type="button" class="modal-close" id="closeCopy" aria-label="Popup band karein">&#10005;</button>
+      </div>
+      <div class="modal-body">
+        <p class="hint" id="copyHint">Ye information copy ho gayi hai:</p>
+        <div class="copy-preview" id="copyPreview"></div>
+        <label class="check-row">
+          <input type="checkbox" id="skipCopyPopup" />
+          <span>Dobara na dikhayein, sirf information copy karein</span>
+        </label>
+        <button type="button" class="copy-btn" id="downloadPng" style="margin-top: 16px;">Download as PNG</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <span class="toast-icon" aria-hidden="true">&#10003;</span>
+    <span id="toastText"></span>
+  </div>
+
+  <script>
+    const MAX_DELIVERY = 500;
+    const STORAGE_KEY = 'profit99_settings_v1';
+    const SAVE_TEXT = 'Changes khud-ba-khud save hoti hain';
+
+    const DEFAULT_CONFIG = {
+      delivery: 100,
+      slabs: [
+        { from: 500, to: 999, profit: 250 },
+        { from: 1000, to: 5000, profit: 1000 },
+        { from: 5001, to: 10000, profit: 2000 },
+        { from: 10001, to: 20000, profit: 2500 },
+        { from: 20001, to: 50000, profit: 5000 },
+        { from: 50001, to: 100000, profit: 8000 }
+      ]
+    };
+    const DEFAULT_PRESETS = [1740, 6500, 15000, 32000, 75000];
+
+    const $ = (id) => document.getElementById(id);
+    const priceInput = $('productPrice');
+    const priceSlider = $('priceSlider');
+    const copyBtn = $('copySummaryBtn');
+    const presetBox = $('presetBox');
+    const slabsBody = $('slabsBody');
+
+    const overlay = $('settingsOverlay');
+    const modal = $('settingsModal');
+    const openBtn = $('openSettings');
+    const closeBtn = $('closeSettings');
+    const doneBtn = $('doneSettings');
+    const modeBtns = document.querySelectorAll('.mode-btn');
+    const modeNote = $('modeNote');
+    const deliveryInput = $('deliveryInput');
+    const deliveryWrap = $('deliveryWrap');
+    const deliveryHint = $('deliveryHint');
+    const cautionWrap = $('cautionWrap');
+    const cautionBtn = $('cautionBtn');
+    const slabList = $('slabList');
+    const addRowBtn = $('addRowBtn');
+    const slabsSummary = $('slabsSummary');
+    const saveStatus = $('saveStatus');
+
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    function fmt(n) {
+      return Number(n).toLocaleString('en-US');
+    }
+
+    function formatPKR(num) {
+      return 'PKR ' + Math.round(num).toLocaleString('en-US');
+    }
+
+    function cloneConfig(c) {
+      return JSON.parse(JSON.stringify(c));
+    }
+
+    function toNum(v) {
+      if (v === null || v === undefined || v === '') return null;
+      const n = Number(v);
+      return Number.isFinite(n) ? n : null;
+    }
+
+    function isValidSlab(s) {
+      return (
+        Number.isFinite(s.from) && Number.isFinite(s.to) && Number.isFinite(s.profit) &&
+        s.from >= 0 && s.to >= s.from && s.profit >= 0
+      );
+    }
+
+    /* ---------- Settings storage ---------- */
+    function loadSettings() {
+      const fresh = { mode: 'default', custom: cloneConfig(DEFAULT_CONFIG) };
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return fresh;
+        const parsed = JSON.parse(raw);
+        const c = (parsed && parsed.custom) || {};
+
+        let delivery = Number(c.delivery);
+        if (!Number.isFinite(delivery) || delivery < 0) delivery = DEFAULT_CONFIG.delivery;
+        delivery = Math.min(MAX_DELIVERY, Math.round(delivery));
+
+        const slabs = Array.isArray(c.slabs) && c.slabs.length
+          ? c.slabs.map((s) => ({ from: toNum(s.from), to: toNum(s.to), profit: toNum(s.profit) }))
+          : cloneConfig(DEFAULT_CONFIG).slabs;
+
+        return { mode: parsed.mode === 'custom' ? 'custom' : 'default', custom: { delivery, slabs } };
+      } catch (_) {
+        return fresh;
+      }
+    }
+
+    let settings = loadSettings();
+    let activeConfig = null;
+    let saveTimer = null;
+
+    function setSaveStatus(ok) {
+      saveStatus.textContent = ok ? '✓ Auto-saved' : 'Save nahi ho saki (browser storage band hai)';
+      clearTimeout(saveTimer);
+      saveTimer = setTimeout(() => { saveStatus.textContent = SAVE_TEXT; }, 2000);
+    }
+
+    function saveSettings() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(settings));
+        setSaveStatus(true);
+      } catch (_) {
+        setSaveStatus(false);
+      }
+    }
+
+    function buildConfig(raw) {
+      const valid = raw.slabs
+        .map((s, i) => ({ from: s.from, to: s.to, profit: s.profit, i }))
+        .filter(isValidSlab)
+        .sort((a, b) => a.from - b.from || a.i - b.i);
+      return {
+        delivery: raw.delivery,
+        slabs: valid.length ? valid : cloneConfig(DEFAULT_CONFIG).slabs
+      };
+    }
+
+    function getActiveConfig() {
+      return buildConfig(settings.mode === 'custom' ? settings.custom : DEFAULT_CONFIG);
+    }
+
+    /* ---------- Calculator ---------- */
+    function slabLabel(s) {
+      return 'Rs. ' + fmt(s.from) + ' – ' + fmt(s.to);
+    }
+
+    function getSlabInfo(price) {
+      const slabs = activeConfig.slabs;
+      const p = Math.ceil(price);
+
+      for (let i = 0; i < slabs.length; i++) {
+        const s = slabs[i];
+        if (p >= s.from && p <= s.to) {
+          return {
+            slabIndex: i,
+            profit: s.profit,
+            label: slabLabel(s),
+            msg: 'Product Rs. ' + fmt(s.from) + ' se Rs. ' + fmt(s.to) + ' ke darmiyan hai → Auto Profit PKR ' + fmt(s.profit) + '.'
+          };
+        }
+      }
+
+      const lowest = slabs[0];
+      if (p < lowest.from) {
+        return {
+          slabIndex: -1,
+          profit: lowest.profit,
+          label: 'Below Rs. ' + fmt(lowest.from),
+          msg: 'Price Rs. ' + fmt(lowest.from) + ' se kam hai — lowest slab profit PKR ' + fmt(lowest.profit) + ' apply kiya gaya hai.'
+        };
+      }
+
+      const below = slabs.filter((s) => s.to < p);
+      const ref = below.reduce((a, b) => (b.to > a.to ? b : a));
+      const maxTo = Math.max(...slabs.map((s) => s.to));
+
+      if (p > maxTo) {
+        return {
+          slabIndex: -1,
+          profit: ref.profit,
+          label: 'Above Rs. ' + fmt(maxTo),
+          msg: 'Price Rs. ' + fmt(maxTo) + ' se zyada hai — top slab profit PKR ' + fmt(ref.profit) + ' apply kiya gaya hai.'
+        };
+      }
+
+      return {
+        slabIndex: slabs.indexOf(ref),
+        profit: ref.profit,
+        label: slabLabel(ref),
+        msg: 'Price slabs ke darmiyan gap mein hai — pichhla slab profit PKR ' + fmt(ref.profit) + ' apply kiya gaya hai.'
+      };
+    }
+
+    function toEndIn99(amount) {
+      const clean = Math.max(100, Math.ceil(amount));
+      const candidate = Math.floor(clean / 100) * 100 + 99;
+      return candidate >= clean ? candidate : candidate + 100;
+    }
+
+    function updateCalculator() {
+      const delivery = activeConfig.delivery;
+      const rawVal = parseFloat(priceInput.value);
+      const basePrice = Number.isFinite(rawVal) && rawVal >= 0 ? rawVal : 0;
+
+      const slab = getSlabInfo(basePrice);
+      const costWithDelivery = basePrice + delivery;
+      const exactTotalWithProfit = costWithDelivery + slab.profit;
+      const final99 = toEndIn99(exactTotalWithProfit);
+      const actualNetProfit = final99 - costWithDelivery;
+      const diffFromExact = final99 - exactTotalWithProfit;
+
+      $('slabBadge').textContent = 'Slab: ' + slab.label;
+      $('inBasePrice').textContent = formatPKR(basePrice);
+      $('inTierProfit').textContent = '+ ' + formatPKR(slab.profit);
+      $('rangeStatus').textContent = slab.msg;
+
+      $('final99Price').textContent = formatPKR(final99);
+      $('rawTotalText').textContent =
+        `Exact Sum (Base + Rs. ${fmt(delivery)} Delivery + Auto Profit): ${formatPKR(exactTotalWithProfit)}`;
+
+      $('sideProfitAmount').textContent = formatPKR(actualNetProfit);
+      $('profitRuleDesc').textContent =
+        `Slab profit ${formatPKR(slab.profit)} + 99 adjustment`;
+
+      $('costWithDelivery').textContent = formatPKR(costWithDelivery);
+      $('slabTargetProfit').textContent = formatPKR(slab.profit);
+      $('roundingDiff').textContent =
+        (diffFromExact >= 0 ? '+ ' : '- ') + formatPKR(Math.abs(diffFromExact));
+
+      slabsBody.querySelectorAll('tr').forEach((row) => {
+        row.classList.toggle('active-slab', Number(row.dataset.slab) === slab.slabIndex);
+      });
+
+      presetBox.querySelectorAll('.preset-btn').forEach((btn) => {
+        btn.classList.toggle('active', Number(btn.dataset.price) === basePrice);
+      });
+    }
+
+    function renderSlabTable() {
+      slabsBody.innerHTML = '';
+      activeConfig.slabs.forEach((s, i) => {
+        const tr = document.createElement('tr');
+        tr.dataset.slab = i;
+        [
+          'PKR ' + fmt(s.from) + ' – ' + fmt(s.to),
+          'PKR ' + fmt(s.profit),
+          '+ PKR ' + fmt(activeConfig.delivery),
+          'Total + Profit → End in 99'
+        ].forEach((text) => {
+          const td = document.createElement('td');
+          td.textContent = text;
+          tr.appendChild(td);
+        });
+        slabsBody.appendChild(tr);
+      });
+    }
+
+    function renderPresets() {
+      let prices;
+      if (settings.mode === 'default') {
+        prices = DEFAULT_PRESETS;
+      } else {
+        const slabs = activeConfig.slabs;
+        const n = slabs.length;
+        const picks = n <= 6
+          ? slabs
+          : Array.from({ length: 6 }, (_, k) => slabs[Math.round(k * (n - 1) / 5)]);
+        prices = picks.map((s) => {
+          const mid = Math.round((s.from + s.to) / 2 / 10) * 10;
+          return Math.min(s.to, Math.max(s.from, mid));
+        });
+        prices = prices.filter((p, idx) => prices.indexOf(p) === idx);
+      }
+
+      presetBox.innerHTML = '';
+      prices.forEach((p) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'preset-btn';
+        btn.dataset.price = p;
+        btn.textContent = 'Rs. ' + fmt(p);
+        presetBox.appendChild(btn);
+      });
+    }
+
+    function syncSliderBounds() {
+      const slabs = activeConfig.slabs;
+      const min = Math.min(...slabs.map((s) => s.from));
+      const max = Math.max(...slabs.map((s) => s.to));
+      priceSlider.min = min;
+      priceSlider.max = Math.max(max, min + 10);
+      const val = parseFloat(priceInput.value);
+      if (Number.isFinite(val)) priceSlider.value = val;
+    }
+
+    function applyConfig() {
+      activeConfig = getActiveConfig();
+      const d = fmt(activeConfig.delivery);
+      $('heroDelivery').textContent = d;
+      $('costDeliveryLabel').textContent = d;
+      $('slabsDelivery').textContent = d;
+      $('inDelivery').textContent = '+ PKR ' + d;
+      $('modeTag').hidden = settings.mode !== 'custom';
+      renderSlabTable();
+      syncSliderBounds();
+      renderPresets();
+      updateCalculator();
+    }
+
+    function persistAndApply() {
+      saveSettings();
+      applyConfig();
+    }
+
+    /* ---------- Settings editor ---------- */
+    function buildRow(s, i, editable, canDelete) {
+      const row = document.createElement('div');
+      row.className = 'slab-row';
+      row.dataset.i = i;
+      row.innerHTML =
+        '<label class="cell"><span class="cell-label">From (PKR)</span>' +
+          '<div class="input-wrap compact"><input type="number" min="0" step="1" inputmode="numeric" data-f="from" placeholder="100" /></div></label>' +
+        '<label class="cell"><span class="cell-label">To (PKR)</span>' +
+          '<div class="input-wrap compact"><input type="number" min="0" step="1" inputmode="numeric" data-f="to" placeholder="1000" /></div></label>' +
+        '<label class="cell"><span class="cell-label">Your Profit (PKR)</span>' +
+          '<div class="input-wrap compact"><input type="number" min="0" step="1" inputmode="numeric" data-f="profit" placeholder="300" /></div></label>' +
+        '<button type="button" class="row-del" aria-label="Ye range delete karein">&#10005;</button>' +
+        '<p class="row-msg" hidden></p>';
+
+      row.querySelectorAll('input').forEach((inp) => {
+        const v = s[inp.dataset.f];
+        inp.value = v === null || v === undefined ? '' : v;
+        inp.disabled = !editable;
+      });
+      const del = row.querySelector('.row-del');
+      del.hidden = !editable;
+      del.disabled = !canDelete;
+      return row;
+    }
+
+    function renderEditor() {
+      const isCustom = settings.mode === 'custom';
+      modeBtns.forEach((b) => {
+        const on = b.dataset.mode === settings.mode;
+        b.classList.toggle('active', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+
+      const cfg = isCustom ? settings.custom : DEFAULT_CONFIG;
+      modeNote.textContent = isCustom
+        ? 'Custom settings active hain. Jo bhi change karenge wo khud save ho jayega.'
+        : 'Default settings active hain (Delivery Rs. 100 + pehle se set slabs). Apna profit set karne ke liye Custom select karein.';
+
+      deliveryInput.value = cfg.delivery;
+      deliveryInput.disabled = !isCustom;
+
+      slabList.innerHTML = '';
+      cfg.slabs.forEach((s, i) => {
+        slabList.appendChild(buildRow(s, i, isCustom, cfg.slabs.length > 1));
+      });
+      addRowBtn.hidden = !isCustom;
+      validateAll();
+    }
+
+    function validateAll() {
+      const isCustom = settings.mode === 'custom';
+      const rows = slabList.querySelectorAll('.slab-row');
+      const raw = settings.custom.slabs;
+      const valids = [];
+      raw.forEach((s, i) => { if (isValidSlab(s)) valids.push({ s, i }); });
+
+      rows.forEach((row, i) => {
+        const msgs = [];
+        if (isCustom) {
+          const s = raw[i];
+          const filled = ['from', 'to', 'profit'].filter((f) => s[f] !== null).length;
+          if (filled === 0) {
+            msgs.push('From, To aur Profit bharein — tab tak ye range ignore hogi.');
+          } else if (filled < 3) {
+            msgs.push('From, To aur Profit teeno bharna zaroori hai — tab tak ye range ignore hogi.');
+          } else if (s.from < 0 || s.to < 0 || s.profit < 0) {
+            msgs.push('Values 0 ya usse zyada honi chahiye.');
+          } else if (s.to < s.from) {
+            msgs.push("'To' value 'From' se chhoti nahi honi chahiye.");
+          } else {
+            const other = valids.find((v) => v.i !== i && v.s.from <= s.to && s.from <= v.s.to);
+            if (other) {
+              msgs.push('Ye range Rs. ' + fmt(other.s.from) + ' – ' + fmt(other.s.to) + ' se overlap kar rahi hai.');
+            }
+          }
+        }
+        const p = row.querySelector('.row-msg');
+        row.classList.toggle('invalid', msgs.length > 0);
+        p.textContent = msgs.join(' ');
+        p.hidden = msgs.length === 0;
+      });
+
+      const noValid = isCustom && valids.length === 0;
+      slabsSummary.hidden = !noValid;
+      if (noValid) {
+        slabsSummary.textContent = 'Abhi koi valid range nahi hai, is liye default slabs use ho rahe hain.';
+      }
+    }
+
+    let limitTimer = null;
+    function flashLimit() {
+      deliveryWrap.classList.remove('shake');
+      void deliveryWrap.offsetWidth;
+      deliveryWrap.classList.add('shake');
+      deliveryHint.classList.add('warn');
+      cautionWrap.classList.add('show');
+      clearTimeout(limitTimer);
+      limitTimer = setTimeout(() => {
+        deliveryWrap.classList.remove('shake');
+        deliveryHint.classList.remove('warn');
+        cautionWrap.classList.remove('show');
+      }, 2600);
+    }
+
+    deliveryInput.addEventListener('input', () => {
+      if (settings.mode !== 'custom') return;
+      let v = deliveryInput.value === '' ? 0 : parseFloat(deliveryInput.value);
+      if (!Number.isFinite(v)) v = 0;
+      if (v < 0) {
+        v = 0;
+        deliveryInput.value = 0;
+      }
+      if (v > MAX_DELIVERY) {
+        v = MAX_DELIVERY;
+        deliveryInput.value = MAX_DELIVERY;
+        flashLimit();
+      }
+      settings.custom.delivery = Math.round(v);
+      persistAndApply();
+    });
+
+    deliveryInput.addEventListener('blur', () => {
+      if (settings.mode === 'custom') deliveryInput.value = settings.custom.delivery;
+    });
+
+    cautionBtn.addEventListener('click', () => {
+      cautionWrap.classList.add('show');
+      clearTimeout(limitTimer);
+      limitTimer = setTimeout(() => cautionWrap.classList.remove('show'), 2600);
+    });
+
+    slabList.addEventListener('input', (e) => {
+      const inp = e.target;
+      if (!inp.dataset || !inp.dataset.f || settings.mode !== 'custom') return;
+      const i = Number(inp.closest('.slab-row').dataset.i);
+      settings.custom.slabs[i][inp.dataset.f] = toNum(inp.value);
+      persistAndApply();
+      validateAll();
+    });
+
+    slabList.addEventListener('click', (e) => {
+      const del = e.target.closest('.row-del');
+      if (!del || del.disabled || settings.mode !== 'custom') return;
+      const i = Number(del.closest('.slab-row').dataset.i);
+      if (settings.custom.slabs.length <= 1) return;
+      settings.custom.slabs.splice(i, 1);
+      persistAndApply();
+      renderEditor();
+    });
+
+    addRowBtn.addEventListener('click', () => {
+      const slabs = settings.custom.slabs;
+      const tos = slabs.filter(isValidSlab).map((s) => s.to);
+      const nextFrom = tos.length ? Math.max(...tos) + 1 : null;
+      slabs.push({ from: nextFrom, to: null, profit: null });
+      persistAndApply();
+      renderEditor();
+      const last = slabList.lastElementChild;
+      if (last) {
+        const target = last.querySelector(nextFrom === null ? '[data-f="from"]' : '[data-f="to"]');
+        if (target) target.focus();
+        last.scrollIntoView({ block: 'nearest' });
+      }
+    });
+
+    modeBtns.forEach((b) => {
+      b.addEventListener('click', () => {
+        const m = b.dataset.mode;
+        if (m === settings.mode) return;
+        settings.mode = m;
+        persistAndApply();
+        renderEditor();
+      });
+    });
+
+    /* ---------- Modal open / close ---------- */
+    let loadTimer = null;
+    let closeTimer = null;
+    let lastFocus = null;
+
+    function openSettings() {
+      clearTimeout(closeTimer);
+      clearTimeout(loadTimer);
+      lastFocus = document.activeElement;
+      renderEditor();
+      modal.classList.add('loading');
+      overlay.classList.add('open');
+      document.body.classList.add('modal-open');
+      requestAnimationFrame(() => overlay.classList.add('visible'));
+      closeBtn.focus();
+      loadTimer = setTimeout(() => {
+        modal.classList.remove('loading');
+        closeBtn.focus();
+      }, reduceMotion ? 0 : 700);
+    }
+
+    function closeSettings() {
+      if (!overlay.classList.contains('open')) return;
+      clearTimeout(loadTimer);
+      overlay.classList.remove('visible');
+      closeTimer = setTimeout(() => {
+        overlay.classList.remove('open');
+        document.body.classList.remove('modal-open');
+        if (lastFocus && lastFocus.focus) lastFocus.focus();
+      }, reduceMotion ? 0 : 220);
+    }
+
+    openBtn.addEventListener('click', openSettings);
+    closeBtn.addEventListener('click', closeSettings);
+    doneBtn.addEventListener('click', closeSettings);
+
+    let downOnOverlay = false;
+    overlay.addEventListener('mousedown', (e) => { downOnOverlay = e.target === overlay; });
+    overlay.addEventListener('click', (e) => {
+      if (downOnOverlay && e.target === overlay) closeSettings();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (!overlay.classList.contains('open')) return;
+      if (e.key === 'Escape') {
+        closeSettings();
+        return;
+      }
+      if (e.key === 'Tab') {
+        const items = Array.from(modal.querySelectorAll('button, input')).filter(
+          (el) => !el.disabled && el.offsetParent !== null
+        );
+        if (!items.length) return;
+        const first = items[0];
+        const last = items[items.length - 1];
+        if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault();
+          last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault();
+          first.focus();
+        }
+      }
+    });
+
+    /* ---------- Calculator events ---------- */
+    priceInput.addEventListener('input', () => {
+      const val = parseFloat(priceInput.value);
+      if (Number.isFinite(val)) {
+        priceSlider.value = Math.min(Number(priceSlider.max), Math.max(Number(priceSlider.min), val));
+      }
+      updateCalculator();
+    });
+
+    priceSlider.addEventListener('input', () => {
+      priceInput.value = priceSlider.value;
+      updateCalculator();
+    });
+
+    presetBox.addEventListener('click', (e) => {
+      const btn = e.target.closest('.preset-btn');
+      if (!btn) return;
+      priceInput.value = btn.dataset.price;
+      priceSlider.value = btn.dataset.price;
+      updateCalculator();
+    });
+
+    /* ---------- Copy popup ---------- */
+    const COPY_POPUP_KEY = 'profit99_skip_copy_popup_v1';
+    const copyBtnLabel = copyBtn.textContent;
+    const copyOverlay = $('copyOverlay');
+    const copyModal = $('copyModal');
+    const closeCopyBtn = $('closeCopy');
+    const copyTitle = $('copyTitle');
+    const copyHint = $('copyHint');
+    const copyPreview = $('copyPreview');
+    const skipCopyBox = $('skipCopyPopup');
+    const settingsCopyBox = $('showCopyPopupSetting');
+
+    function getSkipCopyPopup() {
+      try { return localStorage.getItem(COPY_POPUP_KEY) === '1'; } catch (_) { return false; }
+    }
+
+    function setSkipCopyPopup(v) {
+      try { localStorage.setItem(COPY_POPUP_KEY, v ? '1' : '0'); } catch (_) {}
+    }
+
+    skipCopyBox.checked = getSkipCopyPopup();
+    settingsCopyBox.checked = !skipCopyBox.checked;
+
+    skipCopyBox.addEventListener('change', () => {
+      setSkipCopyPopup(skipCopyBox.checked);
+      settingsCopyBox.checked = !skipCopyBox.checked;
+    });
+
+    settingsCopyBox.addEventListener('change', () => {
+      setSkipCopyPopup(!settingsCopyBox.checked);
+      skipCopyBox.checked = !settingsCopyBox.checked;
+      setSaveStatus(true);
+    });
+
+    let copyCloseTimer = null;
+    let copyLastFocus = null;
+
+    function openCopyPopup() {
+      clearTimeout(copyCloseTimer);
+      copyLastFocus = document.activeElement;
+      copyOverlay.classList.add('open');
+      document.body.classList.add('modal-open');
+      requestAnimationFrame(() => copyOverlay.classList.add('visible'));
+      closeCopyBtn.focus();
+    }
+
+    function closeCopyPopup() {
+      if (!copyOverlay.classList.contains('open')) return;
+      copyOverlay.classList.remove('visible');
+      copyCloseTimer = setTimeout(() => {
+        copyOverlay.classList.remove('open');
+        document.body.classList.remove('modal-open');
+        if (copyLastFocus && copyLastFocus.focus) copyLastFocus.focus();
+      }, reduceMotion ? 0 : 220);
+    }
+
+    let lastCopyItems = [];
+
+    function showCopyPopup(items, copied) {
+      lastCopyItems = items;
+      copyTitle.textContent = copied ? 'Copied ✓' : 'Copy nahi ho saka';
+      copyHint.textContent = copied
+        ? 'Ye information copy ho gayi hai:'
+        : 'Browser ne copy block kar diya — neeche se khud copy kar lein:';
+      copyPreview.innerHTML = '';
+      items.forEach(([label, value]) => {
+        const row = document.createElement('div');
+        row.className = 'copy-line';
+        const b = document.createElement('strong');
+        b.textContent = label + ':';
+        const s = document.createElement('span');
+        s.textContent = ' ' + value;
+        row.append(b, s);
+        copyPreview.appendChild(row);
+      });
+      openCopyPopup();
+    }
+
+    /* ---------- PNG download + toast ---------- */
+    const downloadPngBtn = $('downloadPng');
+    const toast = $('toast');
+    let toastTimer = null;
+
+    function showToast(message) {
+      $('toastText').textContent = message;
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove('show'), 3200);
+    }
+
+    async function buildSummaryPng(items) {
+      try {
+        await Promise.all([
+          document.fonts.load('800 22px Montserrat'),
+          document.fonts.load('700 26px "DM Sans"'),
+          document.fonts.load('400 26px "DM Sans"')
+        ]);
+      } catch (_) {}
+
+      const S = 2, W = 900, pad = 48, rowH = 64, headH = 120;
+      const H = headH + items.length * rowH + 70;
+      const canvas = document.createElement('canvas');
+      canvas.width = W * S;
+      canvas.height = H * S;
+      const ctx = canvas.getContext('2d');
+      ctx.scale(S, S);
+      ctx.textBaseline = 'middle';
+
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(0, 0, W, H);
+      ctx.strokeStyle = '#000000';
+      ctx.lineWidth = 4;
+      ctx.strokeRect(2, 2, W - 4, H - 4);
+
+      ctx.fillStyle = '#ff6a00';
+      ctx.fillRect(pad, 36, 132, 48);
+      ctx.lineWidth = 3;
+      ctx.strokeRect(pad, 36, 132, 48);
+      ctx.fillStyle = '#ffffff';
+      ctx.font = '800 22px Montserrat, sans-serif';
+      ctx.fillText('99 RULE', pad + 16, 61);
+      ctx.fillStyle = '#000000';
+      ctx.font = '800 30px Montserrat, sans-serif';
+      ctx.fillText('Profit Calculator', pad + 152, 61);
+      ctx.fillRect(pad, headH - 12, W - pad * 2, 3);
+
+      items.forEach(([label, value], i) => {
+        const y = headH + i * rowH + rowH / 2;
+        const labelText = label + ':';
+        ctx.fillStyle = '#000000';
+        ctx.font = '700 26px "DM Sans", sans-serif';
+        ctx.fillText(labelText, pad, y);
+        const w = ctx.measureText(labelText).width;
+        ctx.font = '400 26px "DM Sans", sans-serif';
+        ctx.fillText(' ' + value, pad + w, y);
+        if (i < items.length - 1) ctx.fillRect(pad, headH + (i + 1) * rowH - 1, W - pad * 2, 1);
+      });
+
+      ctx.font = '400 16px "DM Sans", sans-serif';
+      ctx.fillStyle = '#000000';
+      ctx.fillText('Generated: ' + new Date().toLocaleString(), pad, headH + items.length * rowH + 34);
+      ctx.fillStyle = '#ff6a00';
+      ctx.fillRect(0, H - 10, W, 10);
+
+      return new Promise((resolve) => canvas.toBlob(resolve, 'image/png'));
+    }
+
+    downloadPngBtn.addEventListener('click', async () => {
+      if (!lastCopyItems.length) return;
+      downloadPngBtn.disabled = true;
+      try {
+        const blob = await buildSummaryPng(lastCopyItems);
+        if (!blob) throw new Error('PNG banane mein masla');
+        const url = URL.createObjectURL(blob);
+        const d = new Date();
+        const p2 = (n) => String(n).padStart(2, '0');
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = `profit-summary-${d.getFullYear()}${p2(d.getMonth() + 1)}${p2(d.getDate())}-${p2(d.getHours())}${p2(d.getMinutes())}.png`;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+        closeCopyPopup();
+        showToast('Information Download Successful.');
+      } catch (_) {
+        showToast('Download nahi ho saka. Dobara koshish karein.');
+      } finally {
+        downloadPngBtn.disabled = false;
+      }
+    });
+
+    closeCopyBtn.addEventListener('click', closeCopyPopup);
+
+    let downOnCopyOverlay = false;
+    copyOverlay.addEventListener('mousedown', (e) => { downOnCopyOverlay = e.target === copyOverlay; });
+    copyOverlay.addEventListener('click', (e) => {
+      if (downOnCopyOverlay && e.target === copyOverlay) closeCopyPopup();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (!copyOverlay.classList.contains('open')) return;
+      if (e.key === 'Escape') {
+        closeCopyPopup();
+        return;
+      }
+      if (e.key === 'Tab') {
+        const items = Array.from(copyModal.querySelectorAll('button, input')).filter(
+          (el) => !el.disabled && el.offsetParent !== null
+        );
+        if (!items.length) return;
+        const first = items[0];
+        const last = items[items.length - 1];
+        if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault();
+          last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault();
+          first.focus();
+        }
+      }
+    });
+
+    copyBtn.addEventListener('click', async () => {
+      const items = [
+        ['Base Price', $('inBasePrice').textContent],
+        ['Delivery', formatPKR(activeConfig.delivery)],
+        ['Selling Price (99)', $('final99Price').textContent],
+        ['Side Profit', $('sideProfitAmount').textContent]
+      ];
+      const text = items.map(([label, value]) => `${label}: ${value}`).join(' | ');
+
+      let copied = true;
+      try {
+        await navigator.clipboard.writeText(text);
+      } catch (_) {
+        copied = false;
+      }
+
+      const popupWillShow = !getSkipCopyPopup();
+      if (popupWillShow) showCopyPopup(items, copied);
+
+      if (copied) {
+        copyBtn.textContent = 'Copied!';
+        setTimeout(() => { copyBtn.textContent = copyBtnLabel; }, 1400);
+      } else if (!popupWillShow) {
+        copyBtn.textContent = text;
+        setTimeout(() => { copyBtn.textContent = copyBtnLabel; }, 4000);
+      }
+    });
+
+    applyConfig();
+  </script>
+</body>
+</html>
